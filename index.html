@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Pioneer Clinic - Management System</title>
+</head>
+
+<body>
+    <nav id="nav">
+        <div class="navTop">
+            <div class="navItem">
+                <img src="./img/clinic-logo.png" alt="Clinic Logo">
+            </div>
+            <div class="navItem">
+                <div class="search">
+                    <input type="text" placeholder="Search doctors or services..." class="searchInput">
+                    <img src="./img/search.png" width="45" height="25" alt="" class="searchIcon">
+                </div>
+            </div>
+            <div class="navItem">
+                <span class="limitedOffer" onclick="location.href='admin.php';" style="cursor: pointer;">Admin Panel</span>
+            </div>
+        </div>
+        <div class="navBottom">
+            <h3 class="menuItem">GENERAL</h3>
+            <h3 class="menuItem">DENTAL</h3>
+            <h3 class="menuItem">CARDIOLOGY</h3>
+            <h3 class="menuItem">PEDIATRICS</h3>
+            <h3 class="menuItem">VISION</h3>
+        </div>
+    </nav>
+
+    <div class="slider">
+        <div class="sliderWrapper">
+            <div class="sliderItem">
+                <img src="./img/general.jpg" alt="General Health Care" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">GENERAL</br> HEALTH</br> CARE</h1>
+                <h2 class="sliderPrice">RM50</h2>
+                <a href="#product">
+                    <button class="buyButton">BOOK NOW!</button>
+                </a>
+            </div>
+            <div class="sliderItem">
+                <img src="./img/dental.jpg" alt="Dental Care" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">DENTAL</br> CLINIC</br> SERVICES</h1>
+                <h2 class="sliderPrice">RM80</h2>
+                <a href="#product">
+                    <button class="buyButton">BOOK NOW!</button>
+                </a>
+            </div>
+            <div class="sliderItem">
+                <img src="./img/cardiology.png" alt="Cardiology" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">EXPERT</br> HEART</br> CARE</h1>
+                <h2 class="sliderPrice">RM150</h2>
+                <a href="#product">
+                    <button class="buyButton">BOOK NOW!</button>
+                </a>
+            </div>
+            <div class="sliderItem">
+                <img src="./img/pediatric.png" alt="Pediatrics" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">CHILD</br> HEALTH</br> SPECIALISTS</h1>
+                <h2 class="sliderPrice">RM70</h2>
+                <a href="#product">
+                    <button class="buyButton">BOOK NOW!</button>
+                </a>
+            </div>
+            <div class="sliderItem">
+                <img src="./img/eye_care.jpg" alt="Vision Care" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">VISION</br> EYE</br> CARE</h1>
+                <h2 class="sliderPrice">RM60</h2>
+                <a href="#product">
+                    <button class="buyButton">BOOK NOW!</button>
+                </a>
+            </div>
+        </div>
+    </div>
+   
+    <div class="features">
+        <div class="feature">
+            <img src="./img/support.png" alt="" class="featureIcon">
+            <span class="featureTitle">24/7 SUPPORT</span>
+            <span class="featureDesc">Round-the-clock emergency and medical assistance.</span>
+        </div>
+        <div class="feature">
+            <img class="featureIcon" src="./img/doctor.png" alt="">
+            <span class="featureTitle">EXPERT DOCTORS</span>
+            <span class="featureDesc">Consult with highly qualified and experienced specialists.</span>
+        </div>
+        <div class="feature">
+            <img class="featureIcon" src="./img/facility_icon.png" alt="">
+            <span class="featureTitle">MODERN LABS</span>
+            <span class="featureDesc">Equipped with the latest diagnostic and medical technology.</span>
+        </div>
+        <div class="feature">
+            <img class="featureIcon" src="./img/contact_icon.png" alt="">
+            <span class="featureTitle">CONTACT US!</span>
+            <span class="featureDesc">Keep in touch via email and patient support system.</span>
+        </div>
+    </div>
+
+    <div class="product" id="product">
+        <img src="./img/consultation.jpg" alt="" class="productImg">
+        <div class="productDetails">
+            <h1 class="productTitle">GENERAL CONSULTATION</h1>
+            <h2 class="productPrice">RM50</h2>
+            <p class="productDesc">A comprehensive consultation with our general practitioners to address your everyday health concerns.</p>
+            
+            <button class="productButton">BOOK APPOINTMENT!</button>
+        </div>
+        
+        <div class="payment">
+            <h1 class="payTitle">Patient Information</h1>
+            <form action="data.php" method="POST">
+                <label>Name and Surname</label>
+                <input type="text" name="name" placeholder="John Doe" class="payInput" required>
+                <br>
+                <label>ID</label>
+                <input type="text" name="id" placeholder="ID Number" class="payInput">
+                <br>
+                <label>Phone Number</label>
+                <input type="text" name="phone" placeholder="+6012 345 6781" class="payInput" maxlength="13" required>
+                <br>
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="john@example.com" class="payInput" required>
+                <br>
+
+                <label class="appointmentLabel">Appointment Date</label>
+                <div class="cardInfo">
+                    <input type="date" name="appointment_date" class="payInput sm" required>
+                    <input type="time" name="time" class="payInput sm" required>
+                    <input type="text" name="appointment_type" placeholder="appointment description" class="payInput sm" required>
+                </div>
+                <button type="submit" class="payButton">Confirm Booking!</button>
+                <span class="close">X</span>
+            </form>
+        </div>
+    </div>
+
+    <div class="gallery">
+        <div class="galleryItem">
+            <h1 class="galleryTitle">Our Facilities</h1>
+            <img src="./img/front_desk.jpg" alt="Front Desk" class="galleryImg">
+        </div>
+        <div class="galleryItem">
+            <img src="./img/lobby.jpg" alt="Waiting Room" class="galleryImg">
+        </div>
+        <div class="galleryItem">
+            <img src="./img/medical_room.jpg" alt="Medical Equipment" class="galleryImg">
+        </div>
+    </div>
+
+    <footer>
+        <div class="footerLeft">
+            <div class="footerMenu">
+                <h1 class="fMenuTitle">About Us</h1>
+                <ul class="fList">
+                    <li class="fListItem">Our Clinic</li>
+                    <li class="fListItem">Contact</li>
+                    <li class="fListItem">Careers</li>
+                    <li class="fListItem">Partner Hospitals</li>
+                    <li class="fListItem">Locations</li>
+                </ul>
+            </div>
+            <div class="footerMenu">
+                <h1 class="fMenuTitle">Patient Info</h1>
+                <ul class="fList">
+                    <li class="fListItem">Support</li>
+                    <li class="fListItem">Billing Info</li>
+                    <li class="fListItem">FAQ</li>
+                    <li class="fListItem">Feedback</li>
+                    <li class="fListItem">Patient Stories</li>
+                </ul>
+            </div>
+            <div class="footerMenu">
+                <h1 class="fMenuTitle">Departments</h1>
+                <ul class="fList">
+                    <li class="fListItem">General Care</li>
+                    <li class="fListItem">Dental</li>
+                    <li class="fListItem">Cardiology</li>
+                    <li class="fListItem">Pediatrics</li>
+                    <li class="fListItem">Vision Care</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footerRight">
+            <div class="footerRightMenu">
+                <h1 class="fMenuTitle">Subscribe to Health Tips</h1>
+                <div class="fMail">
+                    <input type="text" placeholder="your@email.com" class="fInput">
+                    <button class="fButton">Join!</button>
+                </div>
+            </div>
+            <div class="footerRightMenu">
+                <h1 class="fMenuTitle">Follow Us</h1>
+                <div class="fIcons">
+                    <img src="./img/facebook.png" alt="" class="fIcon">
+                    <img src="./img/x_icon.png" alt="" class="fIcon">
+                    <img src="./img/instagram.png" alt="" class="fIcon">
+                    <img src="./img/whatsapp.jpg" alt="" class="fIcon">
+                </div>
+            </div>
+            <div class="footerRightMenu">
+                <span class="copyright">All rights reserved. 2026.</span>
+            </div>
+        </div>
+    </footer>
+    <script src="./app.js"></script>
+</body>
+
+</html>
+

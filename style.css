@@ -1,0 +1,361 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  padding: 0;
+  margin: 0;
+}
+
+/* --- NAVIGATION --- */
+nav {
+  background-color: lightgray;
+  color: white;
+}
+
+.navTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 50px;
+}
+
+.navItem img {
+  height: 40px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  background-color: gray;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+.searchInput {
+  border: none;
+  background-color: transparent;
+  color: white;
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: lightgray;
+}
+
+.limitedOffer {
+  font-size: 20px;
+  border-bottom: 2px solid green;
+  cursor: pointer;
+}
+
+.navBottom {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 40px;               
+    padding: 20px;
+    background-color: lightgray;
+}
+
+.menuItem {
+    margin: 0;            
+    cursor: pointer;
+    color: #333;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+/* --- SLIDER --- */
+.slider {
+  background-size: cover;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 85%);
+  overflow: hidden;
+}
+
+.sliderWrapper {
+  display: flex;
+  width: 500vw;
+  transition: all 1s ease-in-out;
+}
+
+.sliderItem {
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 50px 0;
+  position: relative;
+}
+
+.sliderImg {
+  z-index: 1;
+  width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.sliderTitle {
+  position: absolute;
+  top: 10%;
+  right: 10%;
+  font-size: 60px;
+  font-weight: 900;
+  text-align: center;
+  color: white;
+  z-index: 1;
+}
+
+.sliderPrice {
+  position: absolute;
+  top: 10%;
+  left: 10%;
+  font-size: 60px;
+  font-weight: 300;
+  text-align: center;
+  color: white;
+  border: 1px solid gray;
+  z-index: 1;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+}
+
+.buyButton {
+  position: absolute;
+  top: 50%;
+  right: 10%;
+  font-size: 30px;
+  font-weight: 900;
+  color: white;
+  border: 1px solid gray;
+  background-color: #00b4d8; /* Clinic Teal */
+  z-index: 1;
+  cursor: pointer;
+  padding: 10px 20px;
+}
+
+.buyButton:hover {
+  background-color: white;
+  color: black;
+}
+
+/* --- FEATURES --- */
+.features {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.featureIcon {
+  width: 50px;
+  height: 50px;
+}
+
+.featureTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 20px;
+}
+
+.featureDesc {
+  color: gray;
+  width: 50%;
+  height: 100px;
+}
+
+/* --- PRODUCT / BOOKING AREA --- */
+.product {
+  height: 100vh;
+  background-color: whitesmoke;
+  clip-path: polygon(0 15%, 100% 0, 100% 100%, 0% 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.productImg {
+  width: 50%;
+  max-width: 600px;
+  border-radius: 10px;
+}
+
+.productDetails {
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+}
+
+.productTitle {
+  font-size: 40px;
+  font-weight: 900;
+}
+
+.productDesc {
+  color: gray;
+  font-size: 18px;
+}
+
+.colors {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.color {
+  width: 32px;
+  height: 32px;
+  border-radius: 5px;
+  background-color: black;
+  margin-right: 10px;
+  cursor: pointer;
+}
+.color:last-child { background-color: darkblue; }
+
+.productButton {
+  float: right;
+  padding: 10px 20px;
+  background-color: #1a2a40;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.productButton:hover {
+  background-color: white;
+  color: black;
+}
+
+/* --- PAYMENT / BOOKING MODAL --- */
+.payment {
+  width: 500px;
+  height: 500px;
+  background-color: white;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+  padding: 10px 50px;
+  display: none; /* Hidden by default, toggled via JS */
+  flex-direction: column;
+  box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+  border-radius: 10px;
+}
+
+.payTitle {
+  font-size: 20px;
+  color: lightgray;
+}
+
+.appointmentLabel {
+  display: block;
+  margin: 14px 0 6px;
+  font-size: 14px;
+  font-weight: 300;
+  color: black;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.payInput {
+  padding: 10px;
+  margin: 10px 0px;
+  border: none;
+  border-bottom: 1px solid gray;
+  width: 100%;
+}
+
+.payInput.sm {
+  width: 30%;
+}
+
+.cardInfo {
+  display: flex;
+  justify-content: space-between;
+}
+
+.payButton {
+  position: absolute;
+  height: 40px;
+  bottom: -40px;
+  width: 100%;
+  left: 0;
+  background-color: #38ada9;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 0 0 10px 10px;
+}
+
+.close {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  background-color: gray;
+  color: white;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* --- GALLERY & FOOTER --- */
+.gallery {
+  display: flex;
+  padding: 50px;
+}
+.galleryItem {
+  flex: 1;
+  padding: 50px;
+}
+.galleryImg {
+  width: 100%;
+}
+
+.nsItem {
+  flex: 1;
+  background-color: black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.nsImg {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+footer{
+  display: flex;
+  background-color: #111;
+  color: lightgray;
+  padding: 50px;
+}
+.footerLeft { flex: 2; display: flex; justify-content: space-between; padding: 50px; }
+.footerRight { flex: 1; padding: 50px; display: flex; flex-direction: column; justify-content: space-between;}
+.fList { padding: 0; list-style: none; }
+.fListItem { margin-bottom: 10px; color: gray; cursor: pointer; }
+.fInput { padding: 5px; }
+.fButton { padding: 5px; background-color: black; color: white; border: 1px solid white;}
+.fIcons { display: flex; }
+.fIcon { width: 20px; height: 20px; margin-right: 10px; }
